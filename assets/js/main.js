@@ -7,7 +7,7 @@
   /* Formulario de contacto → Web3Forms (https://web3forms.com).
      La Access Key es pública por diseño: solo permite enviar a firedevelop.com@gmail.com.
      Mientras esté vacía se usa FormSubmit como respaldo. */
-  const WEB3FORMS_KEY = '';
+  const WEB3FORMS_KEY = '3fca6e48-c6bb-4ae2-afad-6f1ef9bdaf38';
   const MAIL = ['firedevelop.com', 'gmail.com'].join('@'); // never written in the HTML
   const FORM_ENDPOINT = WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : 'https://formsubmit.co/ajax/' + MAIL;
 
