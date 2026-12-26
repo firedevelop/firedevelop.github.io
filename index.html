@@ -1,979 +1,585 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="FireDevelop - Desarrollador Full Stack especializado en React, Node.js, comercio electrónico y soluciones empresariales. Portafolio de proyectos y servicios de desarrollo web.">
-    <meta name="keywords" content="desarrollador web, full stack, React, Node.js, JavaScript, e-commerce, desarrollo web">
-    <meta name="author" content="FireDevelop">
-    <title>FireDevelop - Desarrollador Full Stack</title>
-    <link rel="icon" type="image/webp" href="images/logo.webp">
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fireDevelop · Consultora tecnológica | Web, ERP, e-commerce, IA y cloud</title>
+  <meta name="description" content="fireDevelop es una consultora tecnológica que diseña, desarrolla e implanta soluciones a medida: desarrollo web, tiendas online, ERP (Odoo), inteligencia artificial, SaaS, cloud, redes y ciberseguridad. Cuéntanos tu proyecto.">
+  <meta name="keywords" content="consultora tecnológica, desarrollo web, comercio electrónico, ERP, Odoo, Magento, inteligencia artificial, SaaS, full stack, cloud, Azure, AWS, redes, ciberseguridad, integraciones, transformación digital">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="canonical" href="https://firedevelop.com/">
+  <link rel="alternate" hreflang="es" href="https://firedevelop.com/">
+  <link rel="alternate" hreflang="en" href="https://firedevelop.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://firedevelop.com/">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:site_name" content="fireDevelop">
+  <meta property="og:title" content="fireDevelop · Consultora tecnológica">
+  <meta property="og:description" content="Web, e-commerce, ERP, inteligencia artificial, SaaS, cloud y redes. Un solo socio tecnológico para todo tu negocio.">
+  <meta property="og:url" content="https://firedevelop.com/">
+  <meta property="og:image" content="https://firedevelop.com/assets/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css?v=4">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "fireDevelop",
+    "description": "Consultora tecnológica: desarrollo web, comercio electrónico, ERP, inteligencia artificial, SaaS, cloud, redes y ciberseguridad.",
+    "url": "https://firedevelop.com/",
+    "logo": "https://firedevelop.com/assets/img/apple-touch-icon.png",
+    "image": "https://firedevelop.com/assets/img/og.png",
+    "areaServed": ["ES", "Europe", "Latin America"],
+    "knowsAbout": ["Desarrollo web", "Comercio electrónico", "ERP", "Odoo", "Magento", "Inteligencia artificial", "SaaS", "Cloud", "Microsoft Azure", "AWS", "Redes", "Ciberseguridad"]
+  }
+  </script>
 </head>
 <body>
-    <!-- Navegación -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="nav-logo">
-                <img src="images/logo.webp" alt="FireDevelop Logo" class="logo-image">
-                <span class="logo-text">fireDevelop</span>
-            </a>
-            <div class="nav-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#inicio" class="nav-link">Inicio</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#sobre-mi" class="nav-link">Sobre Mí</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#habilidades" class="nav-link">Habilidades</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#proyectos" class="nav-link">Proyectos</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contacto" class="nav-link">Contacto</a>
-                </li>
-            </ul>
-        </div>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 4v5M10 4v5"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+    <symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 64 64"><path d="M13 29c3 3.5 7 6 7 11.5V53a6 6 0 0 1-12 0V39c0-4 3.5-5.5 5-10Z" fill="url(#fd-g1)"/><path d="M31 14c4 4.5 8 8.5 8 15v24a6 6 0 0 1-12 0V27.5c0-5 3.5-7.5 4-13.5Z" fill="url(#fd-g2)"/><path d="M49 2c4.5 5.5 8 10 8 17.5V53a6 6 0 0 1-12 0V16c0-6 3.5-8.5 4-14Z" fill="url(#fd-g3)"/></symbol>
+    <linearGradient id="fd-g1" x1="0" y1="64" x2="0" y2="20" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E5281F"/><stop offset="1" stop-color="#FF4A2B"/></linearGradient>
+    <linearGradient id="fd-g2" x1="0" y1="64" x2="0" y2="10" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF4A24"/><stop offset="1" stop-color="#FF7A22"/></linearGradient>
+    <linearGradient id="fd-g3" x1="0" y1="64" x2="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF7A1F"/><stop offset="1" stop-color="#FFC14D"/></linearGradient>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="brand" aria-label="fireDevelop, inicio">
+      <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="brand__name">fire<b>Develop</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#sectores">Sectores</a>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#casos">Casos</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto" class="btn btn--accent btn--sm nav__cta">Hablemos <svg class="ico"><use href="#i-arrow"/></svg></a>
     </nav>
+    <details class="lang" id="lang">
+      <summary aria-label="Idioma: Español. Cambiar idioma"><svg class="ico"><use href="#i-globe"/></svg><span>ES</span><svg class="ico lang__chev"><use href="#i-chevron"/></svg></summary>
+      <div class="lang__menu">
+        <a href="/" lang="es" hreflang="es" aria-current="true">Español <svg class="ico"><use href="#i-check"/></svg></a>
+        <a href="/en/" lang="en" hreflang="en" data-lang="en">English</a>
+      </div>
+    </details>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
 
-    <!-- Sección Inicio -->
-    <section id="inicio" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">¡Hola! Soy <span class="text-gradient typewriter" id="typewriter"></span></h1>
-                <p class="hero-subtitle">Desarrollador & Consultor Técnico</p>
-                <p class="hero-description">Especializado en React y soluciones empresariales. Creo aplicaciones web robustas y sistemas de comercio electrónico que impulsan el crecimiento de los negocios.</p>
-                <div class="hero-buttons">
-                    <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
-                    <a href="https://www.linkedin.com/in/firedevelop/" class="btn btn-secondary" target="_blank">
-                        <i class="fab fa-linkedin"></i> LinkedIn
-                    </a>
-                    
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="images/profile.webp" 
-                     alt="FireDevelop - Desarrollador Full Stack" 
-                     class="profile-image" 
-                     loading="lazy"
-                     id="profileImage"
-                     data-original="images/profile.webp"
-                     data-hover="images/profile-hack-1.webp">
-            </div>
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="dot"></span> Consultora tecnológica · Proyectos en remoto y presenciales</p>
+      <h1 class="hero__title reveal">Convertimos la tecnología en <em>resultados</em> para tu negocio.</h1>
+      <p class="hero__lead reveal">Diseñamos, construimos y mantenemos soluciones digitales a medida: desde una web o una tienda online hasta un ERP, una red corporativa o un agente de inteligencia artificial. Un único socio tecnológico para todo tu ecosistema.</p>
+      <div class="hero__actions reveal">
+        <a href="#contacto" class="btn btn--accent btn--lg">Cuéntanos tu proyecto <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a href="#servicios" class="btn btn--ghost btn--lg">Ver capacidades</a>
+      </div>
+      <ul class="hero__proof reveal">
+        <li><svg class="ico"><use href="#i-check"/></svg> Primera consulta sin coste</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Respuesta en menos de 24 h</li>
+        <li><svg class="ico"><use href="#i-check"/></svg> Presupuesto cerrado</li>
+      </ul>
+    </div>
+
+    <div class="hero__visual reveal">
+      <figure class="hero__photo">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1000&h=1180&fit=crop&q=75&auto=format" alt="Dos profesionales celebrando un proyecto en la oficina" width="1000" height="1180" fetchpriority="high">
+      </figure>
+      <div class="float float--a" aria-hidden="true"><span class="float__ico"><svg class="ico"><use href="#i-check"/></svg></span><div><strong>Proyecto en producción</strong><small>Entregado según lo previsto</small></div></div>
+      <div class="float float--b" aria-hidden="true"><div class="float__row"><span><svg class="ico"><use href="#i-code"/></svg></span><span><svg class="ico"><use href="#i-layers"/></svg></span><span><svg class="ico"><use href="#i-spark"/></svg></span><span><svg class="ico"><use href="#i-cloud"/></svg></span></div><strong>Todo tu negocio, conectado</strong></div>
+      <div class="float float--c" aria-hidden="true"><svg class="ico"><use href="#i-clock"/></svg> Respuesta en &lt; 24 h</div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Áreas tecnológicas">
+    <div class="marquee__track">
+      <span>Desarrollo web</span><span>Comercio electrónico</span><span>ERP &amp; CRM</span><span>Inteligencia artificial</span><span>SaaS</span><span>Full stack</span><span>Cloud &amp; DevOps</span><span>Redes</span><span>Ciberseguridad</span><span>Integraciones &amp; APIs</span><span>Automatización</span><span>Transformación digital</span>
+      <span aria-hidden="true">Desarrollo web</span><span aria-hidden="true">Comercio electrónico</span><span aria-hidden="true">ERP &amp; CRM</span><span aria-hidden="true">Inteligencia artificial</span><span aria-hidden="true">SaaS</span><span aria-hidden="true">Full stack</span><span aria-hidden="true">Cloud &amp; DevOps</span><span aria-hidden="true">Redes</span><span aria-hidden="true">Ciberseguridad</span><span aria-hidden="true">Integraciones &amp; APIs</span><span aria-hidden="true">Automatización</span><span aria-hidden="true">Transformación digital</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO / STATS ============ -->
+<section class="section intro">
+  <div class="container intro__grid">
+    <div class="collage reveal">
+      <img class="collage__a" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=1000&fit=crop&q=75&auto=format" alt="Equipo en un taller de trabajo con notas adhesivas" loading="lazy" width="900" height="1000">
+      <img class="collage__b" src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=700&h=560&fit=crop&q=75&auto=format" alt="Dos personas revisando código en un portátil" loading="lazy" width="700" height="560">
+      <div class="collage__badge"><strong>+30</strong><span>proyectos<br>entregados</span></div>
+    </div>
+    <div class="intro__text">
+      <p class="kicker reveal">Quiénes somos</p>
+      <h2 class="h2 reveal">Tecnología sin etiquetas. <em>Soluciones</em> sin límites.</h2>
+      <div class="reveal">
+      <p>No nos casamos con una herramienta ni con un sector. Escuchamos el problema, analizamos el contexto y elegimos la tecnología que de verdad encaja: a veces es una web rápida, otras un ERP bien integrado, y cada vez más, una capa de inteligencia artificial que ahorra horas de trabajo.</p>
+      <p>Trabajamos con autónomos, pymes y empresas que necesitan avanzar sin tener que coordinar a cinco proveedores distintos.</p>
+      </div>
+      <a href="#enfoque" class="link link--dark reveal">Conoce nuestro enfoque <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+  <div class="container stats">
+    <div class="stat reveal"><strong data-count="30">30</strong><span>proyectos entregados</span></div>
+    <div class="stat reveal"><strong data-count="10">10</strong><span>áreas tecnológicas</span></div>
+    <div class="stat reveal"><strong>24<small>h</small></strong><span>tiempo máximo de respuesta</span></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="servicios">
+  <div class="container">
+    <div class="section__head">
+      <p class="kicker reveal">Capacidades</p>
+      <h2 class="h2 reveal">Todo lo que tu empresa necesita, <em>bajo un mismo techo</em>.</h2>
+      <p class="section__lead reveal">Estas son nuestras áreas habituales. ¿Tu reto no aparece? Probablemente también podamos ayudarte: pregúntanos.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-code"/></svg></div>
+        <h3>Desarrollo web &amp; apps</h3>
+        <p>Webs corporativas, landing pages que convierten, aplicaciones web y móviles a medida con un rendimiento impecable.</p>
+        <ul class="tags"><li>React</li><li>Node.js</li><li>PHP</li><li>PWA</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-cart"/></svg></div>
+        <h3>Comercio electrónico</h3>
+        <p>Tiendas online B2C y B2B, multi-idioma y multi-país, con pasarelas de pago, logística, marketing y analítica integrados.</p>
+        <ul class="tags"><li>Magento</li><li>WooCommerce</li><li>Shopify</li><li>Pagos</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-layers"/></svg></div>
+        <h3>ERP, CRM &amp; integraciones</h3>
+        <p>Implantación y personalización de ERP, conexión entre sistemas y sincronización de stock, ventas y facturación en tiempo real.</p>
+        <ul class="tags"><li>Odoo</li><li>APIs REST</li><li>ETL</li><li>Docker</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-spark"/></svg></div>
+        <h3>Inteligencia artificial</h3>
+        <p>Asistentes y chatbots entrenados con tus datos, agentes que automatizan tareas, extracción de documentos y analítica predictiva.</p>
+        <ul class="tags"><li>LLM</li><li>Agentes</li><li>RAG</li><li>Automatización</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-app"/></svg></div>
+        <h3>SaaS &amp; producto digital</h3>
+        <p>Del MVP a la plataforma escalable: arquitectura, paneles de administración, suscripciones, multi-tenant y despliegue continuo.</p>
+        <ul class="tags"><li>Full stack</li><li>MVP</li><li>Dashboards</li><li>Stripe</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-cloud"/></svg></div>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>Migración a la nube, contenedores, CI/CD, copias de seguridad y monitorización. Infraestructura que no te quita el sueño.</p>
+        <ul class="tags"><li>Azure</li><li>AWS</li><li>Docker</li><li>Linux</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-network"/></svg></div>
+        <h3>Redes &amp; sistemas</h3>
+        <p>Diseño e instalación de redes WiFi y cableadas, puesta en marcha de Microsoft 365, puestos de trabajo y soporte IT.</p>
+        <ul class="tags"><li>UniFi</li><li>Microsoft 365</li><li>Windows</li><li>VPN</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-shield"/></svg></div>
+        <h3>Ciberseguridad</h3>
+        <p>Autenticación en dos pasos, control de accesos, auditorías, hardening de servidores y buenas prácticas para tu equipo.</p>
+        <ul class="tags"><li>2FA / OTP</li><li>IAM</li><li>Auditoría</li><li>RGPD</li></ul>
+      </article>
+      <article class="card card--cta reveal">
+        <div class="card__icon"><svg class="ico"><use href="#i-compass"/></svg></div>
+        <h3>Consultoría &amp; transformación digital</h3>
+        <p>¿No sabes por dónde empezar? Analizamos tus procesos y te entregamos una hoja de ruta tecnológica priorizada por impacto.</p>
+        <a href="#contacto" class="link">Solicitar diagnóstico <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTORS ============ -->
+<section class="section sectors" id="sectores">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <p class="kicker reveal">Sectores</p>
+        <h2 class="h2 reveal">Personas reales, <em>negocios reales</em>.</h2>
+      </div>
+      <p class="section__lead reveal">Detrás de cada proyecto hay un equipo que quiere trabajar mejor. Por eso no nos limitamos a un sector: adaptamos la tecnología a cada negocio.</p>
+    </div>
+    <div class="sectors__grid">
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Retail &amp; e-commerce</h3><p>Tiendas online, TPV y gestión de stock.</p></div></article>
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Hostelería &amp; turismo</h3><p>Reservas, cartas digitales y redes WiFi.</p></div></article>
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Industria &amp; logística</h3><p>ERP, trazabilidad y automatización.</p></div></article>
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Salud</h3><p>Citas online, portales y datos seguros.</p></div></article>
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Educación</h3><p>Plataformas formativas y paneles de gestión.</p></div></article>
+      <article class="sector reveal"><img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=640&h=800&fit=crop&q=75&auto=format" alt="" loading="lazy" width="640" height="800"><div class="sector__body"><h3>Servicios profesionales</h3><p>Webs, CRM, IA y productividad.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="section approach dark" id="enfoque">
+  <div class="container approach__grid">
+    <div class="approach__visual reveal" aria-hidden="true">
+      <svg class="orbit" viewBox="0 0 520 520">
+        <defs>
+          <radialGradient id="core-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FF6A1F" stop-opacity=".55"/><stop offset="1" stop-color="#FF6A1F" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="260" cy="260" r="200" class="orbit__ring"/>
+        <circle cx="260" cy="260" r="130" class="orbit__ring orbit__ring--inner"/>
+        <circle cx="260" cy="260" r="120" fill="url(#core-glow)"/>
+        <g class="orbit__links">
+          <path d="M260 260 L260 60"/><path d="M260 260 L433 160"/><path d="M260 260 L433 360"/>
+          <path d="M260 260 L260 460"/><path d="M260 260 L87 360"/><path d="M260 260 L87 160"/>
+        </g>
+      </svg>
+      <div class="core"><svg class="core__mark"><use href="#i-logo"/></svg><span>Tu negocio</span></div>
+      <div class="node" style="--x:50%;--y:11.5%"><svg class="ico"><use href="#i-code"/></svg>Web &amp; Apps</div>
+      <div class="node" style="--x:83.3%;--y:30.8%"><svg class="ico"><use href="#i-layers"/></svg>ERP</div>
+      <div class="node" style="--x:83.3%;--y:69.2%"><svg class="ico"><use href="#i-spark"/></svg>IA</div>
+      <div class="node" style="--x:50%;--y:88.5%"><svg class="ico"><use href="#i-cloud"/></svg>Cloud</div>
+      <div class="node" style="--x:16.7%;--y:69.2%"><svg class="ico"><use href="#i-network"/></svg>Redes</div>
+      <div class="node" style="--x:16.7%;--y:30.8%"><svg class="ico"><use href="#i-cart"/></svg>E-commerce</div>
+    </div>
+    <div class="approach__content">
+      <p class="kicker reveal">Nuestro enfoque</p>
+      <h2 class="h2 reveal">Agnósticos en tecnología. <em>Obsesionados</em> con el resultado.</h2>
+      <p class="section__lead reveal">Recomendamos la solución que más te conviene a ti, no la que más nos conviene a nosotros. Y si algo no tiene sentido para tu negocio, te lo diremos.</p>
+      <div class="pillars">
+        <div class="pillar reveal"><svg class="ico"><use href="#i-target"/></svg><h3>Visión 360º</h3><p>Web, sistemas, datos e infraestructura como un todo. Sin islas tecnológicas.</p></div>
+        <div class="pillar reveal"><svg class="ico"><use href="#i-clock"/></svg><h3>Entregas por fases</h3><p>Resultados visibles desde las primeras semanas, validados contigo.</p></div>
+        <div class="pillar reveal"><svg class="ico"><use href="#i-users"/></svg><h3>Trato directo</h3><p>Hablas con quien diseña y construye tu solución. Sin intermediarios.</p></div>
+        <div class="pillar reveal"><svg class="ico"><use href="#i-refresh"/></svg><h3>Acompañamiento</h3><p>Soporte, mejoras, seguridad y evolución después del lanzamiento.</p></div>
+      </div>
+      <a href="#contacto" class="btn btn--accent reveal">Agenda una llamada <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section process" id="proceso">
+  <div class="container">
+    <div class="section__head">
+      <p class="kicker reveal">Cómo trabajamos</p>
+      <h2 class="h2 reveal">De la idea a producción en <em>cuatro pasos</em>.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step__n">01</span><h3>Descubrimiento</h3><p>Una reunión sin coste para entender tu negocio, tus objetivos y el punto de partida.</p></li>
+      <li class="step reveal"><span class="step__n">02</span><h3>Propuesta</h3><p>Solución técnica, plan por fases, plazos y presupuesto cerrado. Sin sorpresas.</p></li>
+      <li class="step reveal"><span class="step__n">03</span><h3>Construcción</h3><p>Desarrollo iterativo con demos periódicas y acceso al progreso en todo momento.</p></li>
+      <li class="step reveal"><span class="step__n">04</span><h3>Lanzamiento &amp; evolución</h3><p>Puesta en producción, formación a tu equipo y soporte para seguir creciendo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ENGAGEMENT MODELS ============ -->
+<section class="section models">
+  <div class="container">
+    <div class="section__head">
+      <p class="kicker reveal">Modelos de colaboración</p>
+      <h2 class="h2 reveal">Elige cómo quieres <em>trabajar con nosotros</em>.</h2>
+    </div>
+    <div class="plans">
+      <article class="plan reveal">
+        <h3>Proyecto llave en mano</h3>
+        <p class="plan__desc">Un alcance definido, un precio cerrado y una fecha de entrega.</p>
+        <ul class="plan__list">
+          <li><svg class="ico"><use href="#i-check"/></svg>Análisis y diseño incluidos</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Presupuesto y plazos fijos</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Garantía post-entrega</li>
+        </ul>
+        <p class="plan__fit">Ideal para: webs, tiendas online, implantaciones de ERP, MVPs.</p>
+        <a href="#contacto" class="btn btn--outline" data-type="Proyecto llave en mano">Pedir presupuesto</a>
+      </article>
+      <article class="plan plan--featured reveal">
+        <span class="plan__badge">Recomendado</span>
+        <h3>Soporte &amp; evolución</h3>
+        <p class="plan__desc">Una cuota mensual para mantener, proteger y mejorar tu tecnología.</p>
+        <ul class="plan__list">
+          <li><svg class="ico"><use href="#i-check"/></svg>Mantenimiento y actualizaciones</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Copias de seguridad y monitorización</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Horas de mejora cada mes</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Atención prioritaria</li>
+        </ul>
+        <p class="plan__fit">Ideal para: empresas con plataformas en producción.</p>
+        <a href="#contacto" class="btn btn--accent" data-type="Soporte y evolución mensual">Quiero saber más</a>
+      </article>
+      <article class="plan reveal">
+        <h3>Equipo bajo demanda</h3>
+        <p class="plan__desc">Capacidad técnica flexible que se integra con tu equipo.</p>
+        <ul class="plan__list">
+          <li><svg class="ico"><use href="#i-check"/></svg>Bolsa de horas o dedicación</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Perfiles full stack, sistemas e IA</li>
+          <li><svg class="ico"><use href="#i-check"/></svg>Escala según tus necesidades</li>
+        </ul>
+        <p class="plan__fit">Ideal para: picos de trabajo y equipos internos.</p>
+        <a href="#contacto" class="btn btn--outline" data-type="Equipo bajo demanda">Consultar disponibilidad</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="section cases" id="casos">
+  <div class="container">
+    <div class="section__head section__head--row">
+      <div>
+        <p class="kicker reveal">Casos</p>
+        <h2 class="h2 reveal">Retos reales, <em>soluciones</em> a medida.</h2>
+      </div>
+      <p class="section__lead reveal">Una muestra de los proyectos que hemos llevado a cabo. Por confidencialidad, no publicamos el nombre de nuestros clientes.</p>
+    </div>
+    <div class="cases__grid">
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Retail · E-commerce</span></div>
+        <div class="case__body">
+          <span class="case__client">Editorial internacional</span>
+          <h3>Una tienda online para vender en varios países</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Vender un amplio catálogo en distintos mercados, con varios idiomas, monedas, impuestos y métodos de envío.</dd></div>
+            <div><dt>Solución</dt><dd>Plataforma de comercio electrónico multi-país con pasarelas de pago locales, logística integrada y herramientas de marketing.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>Todos los países se gestionan desde un único sistema, y abrir un mercado nuevo no obliga a rehacer la tienda.</dd></div>
+          </dl>
         </div>
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
+      </article>
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Distribución · Integración</span></div>
+        <div class="case__body">
+          <span class="case__client">Distribución</span>
+          <h3>Ventas y stock sincronizados entre ERP y tienda</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Mantener alineados el stock y las ventas entre el ERP y la tienda online sin trabajo manual.</dd></div>
+            <div><dt>Solución</dt><dd>Conector a medida que sincroniza pedidos, productos y existencias entre ambos sistemas de forma automática.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>Se elimina la doble introducción de datos y el riesgo de vender productos sin existencias.</dd></div>
+          </dl>
         </div>
-    </section>
-
-    <!-- Sección Sobre Mí -->
-    <section id="sobre-mi" class="about">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Sobre Mí</h2>
-                <p class="section-subtitle">Conoce más sobre mi experiencia y pasión por la tecnología</p>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>¿Quién soy?</h3>
-                    <p>
-                        Desarrollador con amplia experiencia en la creación de aplicaciones web modernas y sistemas empresariales. Me especializo en React y tecnologías de comercio electrónico.
-                    </p>
-                    <p>
-                        Mi pasión se centra en desarrollar soluciones robustas que resuelvan problemas reales del negocio. Desde aplicaciones POS hasta sistemas de gestión completos, siempre busco la excelencia técnica y la mejor experiencia de usuario.
-                    </p>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <h4>37+</h4>
-                            <p>Proyectos Completados</p>
-                        </div>
-                        <div class="stat-item">
-                            <h4>25+</h4>
-                            <p>Clientes Satisfechos</p>
-                        </div>
-                        <div class="stat-item">
-                            <h4>15+</h4>
-                            <p>Años de Experiencia</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image">
-                    <div class="about-placeholder">
-                        <i class="fas fa-code"></i>
-                    </div>
-                </div>
-            </div>
+      </article>
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Empresa · Cloud</span></div>
+        <div class="case__body">
+          <span class="case__client">Empresa de servicios</span>
+          <h3>Una oficina moderna, segura y en la nube</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Modernizar las herramientas de trabajo del equipo y conectar los distintos sistemas de la empresa.</dd></div>
+            <div><dt>Solución</dt><dd>Implantación de Microsoft 365, despliegue de servicios en Azure e integración con el sistema de gestión.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>El equipo trabaja desde cualquier lugar con la información centralizada, compartida y protegida.</dd></div>
+          </dl>
         </div>
-    </section>
-
-    <!-- Sección Habilidades -->
-    <section id="habilidades" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Habilidades</h2>
-                <p class="section-subtitle">Tecnologías y herramientas</p>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-laptop-code"></i> Frontend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-react"></i>
-                            <span>React</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-js"></i>
-                            <span>JavaScript ES6+</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-html5"></i>
-                            <span>HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-css3-alt"></i>
-                            <span>CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-wind"></i>
-                            <span>TailwindUI</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-server"></i> Backend</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-node-js"></i>
-                            <span>Node.js</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-leaf"></i>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database"></i>
-                            <span>SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cloud"></i>
-                            <span>REST APIs</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-shopping-cart"></i>
-                            <span>Magento</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-wordpress"></i>
-                            <span>WordPress</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cogs"></i>
-                            <span>Odoo</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> DevOps & Herramientas</h3>
-                    <div class="skill-items">
-                        <div class="skill-item">
-                            <i class="fab fa-docker"></i>
-                            <span>Docker</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-git-alt"></i>
-                            <span>Git</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-cloud"></i>
-                            <span>Azure</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-aws"></i>
-                            <span>Amazon AWS</span>
-                        </div>
-                    </div>
-                </div>
-            </div>  
+      </article>
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Hostelería · Redes</span></div>
+        <div class="case__body">
+          <span class="case__client">Hotel</span>
+          <h3>Conexión fiable en todo el establecimiento</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Ofrecer WiFi de calidad en habitaciones y zonas comunes, separando la red de clientes de la de gestión interna.</dd></div>
+            <div><dt>Solución</dt><dd>Diseño, instalación y administración centralizada de una red profesional segmentada.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>Cobertura en todo el hotel y una red que se supervisa y ajusta en remoto.</dd></div>
+          </dl>
         </div>
-    </section>
-
-    <!-- Sección Proyectos -->
-    <section id="proyectos" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Proyectos</h2>
-                <p class="section-subtitle">Algunos de mis trabajos más destacados</p>
-            </div>
-            <div class="projects-grid">
-                <!-- Proyectos iniciales (primeros 8) -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/01.webp" alt="Tipify PDA" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://tipify2.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/Tipify" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Tipify - Venta Directa PDA</h3>
-                        <p>Aplicación React completa para venta directa con tecnología PDA. Sistema robusto para gestión de ventas, inventario y procesamiento de pagos en tiempo real.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>PDA</span>
-                            <span>E-commerce</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/02.webp" alt="POS Plus" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://posplus.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/posplus" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>POS Plus - Terminal Punto de Venta</h3>
-                        <p>Sistema POS completo desarrollado en React para terminal de punto de venta. Incluye gestión de inventario, procesamiento de pagos y reportes detallados.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>POS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/03-1.webp" alt="Calorie Counter" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Microsoft</h3>
-                        <p>Ecosistema Microsoft: Implementación de Office 365, despliegue en Azure y conexión de sistemas ERP. Enfocado en la optimización de procesos y la integración tecnológica en entornos empresariales.</p>
-                        <div class="project-tech">
-                            <span>Azure</span>
-                            <span>Office 365</span>
-                            <span>Linux / Windows</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/03.webp" alt="Calorie Counter" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://calorie-counter-api-usereducer.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/calorieCounterAPI" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Calorie Counter - Nutrición API</h3>
-                        <p>Contador de calorías desarrollado en React con useReducer. Consume APIs nutricionales para tracking de alimentos y análisis dietético completo.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>useReducer</span>
-                            <span>API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/04.webp" alt="CryptoBit" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://cryptobit2.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/cryptoBIT" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>CryptoBit - Cotización Criptomonedas</h3>
-                        <p>Aplicación React que consume APIs de criptomonedas para mostrar cotizaciones en tiempo real. Dashboard interactivo con gráficos y análisis de mercado.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>API</span>
-                            <span>Charts</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/05.webp" alt="NextFilm" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://nextfilm2.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/NEXTFILM" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>NextFilm - Streaming App</h3>
-                        <p>Aplicación tipo Netflix desarrollada en React que consume APIs de películas. Interfaz moderna con búsqueda avanzada y recomendaciones personalizadas.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>API Netflix</span>
-                            <span>Streaming</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/06.webp" alt="Quiz Exam" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://quiz-exam-real-time-score.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/Quiz-Exam-Real-Time-Score" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Quiz Exam - Sistema de Exámenes</h3>
-                        <p>Sistema de exámenes en línea con JavaScript y JSON. Corrección automática en tiempo real, puntuación instantánea y reportes detallados de resultados.</p>
-                        <div class="project-tech">
-                            <span>JavaScript</span>
-                            <span>JSON</span>
-                            <span>Real-time</span>
-                        </div>
-                    </div>
-                </div>
-                <!-- 7 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/07.webp" alt="Adobe InDesign Scripts" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/firedevelop/id0000013-Adobe-InDesign-Scripts-Examples" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                                <a href="https://github.com/firedevelop/id0000013-Adobe-InDesign-Scripts-Examples" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Adobe InDesign Scripts</h3>
-                        <p>Colección de plugins JavaScript para Adobe InDesign. Automatización de procesos de diseño y flujos de trabajo editorial.</p>
-                        <div class="project-tech">
-                            <span>JavaScript</span>
-                            <span>Adobe</span>
-                            <span>Automation</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="images/projects/08.webp" alt="Adobe InDesign Scripts" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://github.com/firedevelop/odoo-docker" class="project-link" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Odoo</h3>
-                        <p>Implementación de Odoo con Docker para facilitar el despliegue. Configuración completa para sistemas ERP empresariales.</p>
-                        <div class="project-tech">
-                            <span>Docker</span>
-                            <span>Odoo</span>
-                            <span>AWS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Proyectos adicionales (ocultos inicialmente) -->
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/09.1.webp" alt="UniFi" loading="lazy">
-                        <div class="project-overlay">
-                            
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>UniFi</h3>
-                        <p>Implementación y administración de infraestructuras de red UniFi en entorno hotelero.</p>
-                        <div class="project-tech">
-                            <span>UniFi</span>
-                            <span>Redes</span>
-                        </div>
-                    </div>
-                </div>
-
-                
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/10.webp" alt="Tienda Online" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://tharpa.com/es" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Magento - Tienda Online internacional</h3>
-                        <p>Tienda online con multitud de extensiones, pasarelas de pago, marketing, sistemas de envío, personalizado para múltiples países e idiomas.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                                                 <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/11.webp" alt="Tienda Online" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://taupe-capybara-f41f16.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Tienda Online</h3>
-                        <p>Tienda online especializada en muebles.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/12.webp" alt="Derecho Penal - Delitos Informáticos" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://derecho-penal-delitos-informaticos.vercel.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Derecho Penal - Delitos Informáticos</h3>
-                        <p>Aplicación web especializada en derecho penal informático. Plataforma educativa con recursos legales y casos de estudio actualizados.</p>
-                        <div class="project-tech">
-                            <span>React</span>
-                            <span>Vercel</span>
-                            <span>Legal Tech</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/13.webp" alt="Nody Starting Page" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://resplendent-lily-8dbf50.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Nody Starting Page</h3>
-                        <p>Landing page moderna y responsiva con diseño minimalista. Página de inicio optimizada para conversión con animaciones suaves.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/14.webp" alt="Marketing Product" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://resplendent-lily-8dbf50.netlify.app/layout-one-2.html" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Marketing Product</h3>
-                        <p>Landing page especializada en marketing de productos. Diseño optimizado para conversión con elementos visuales atractivos y call-to-actions efectivos.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Marketing</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/15.webp" alt="Muebles Bisum" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://inquisitive-trifle-c0ab78.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Muebles Bisum</h3>
-                        <p>Sitio web corporativo para empresa de muebles. Catálogo de productos interactivo con galería de imágenes y sistema de consultas.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/16.webp" alt="Landing Soluciones Analíticas" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://spiffy-donut-c37f68.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Landing Soluciones Analíticas</h3>
-                        <p>Landing page para servicios de análisis de datos. Presenta soluciones empresariales con gráficos interactivos y casos de uso.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Analytics</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/17.webp" alt="Café Stradale" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://effulgent-sopapillas-deb4bd.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Café Stradale</h3>
-                        <p>Sitio web para cafetería con menú digital interactivo. Incluye sistema de reservas, galería de productos y información de contacto.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/18.webp" alt="Digincy Marketing" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://luminous-shortbread-843ae2.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Digincy Marketing</h3>
-                        <p>Sitio web para agencia de marketing digital. Presenta servicios, portfolio de clientes y estrategias de marketing digital.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Marketing</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/19.webp" alt="Medical Labs" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://cheery-mermaid-b802a4.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Medical Labs</h3>
-                        <p>Plataforma web para laboratorio médico. Sistema de gestión de pacientes, resultados de análisis y citas médicas online.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Medical</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/20.webp" alt="Kaylee Fotógrafa" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://snazzy-hummingbird-f69b42.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Kaylee Fotógrafa</h3>
-                        <p>Portfolio profesional para fotógrafa. Galería de trabajos, servicios ofrecidos y sistema de contacto para sesiones fotográficas.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Photography</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/21.webp" alt="Asore Soluciones" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://strong-tiramisu-6a0cd3.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Asore Soluciones</h3>
-                        <p>Sitio web corporativo para empresa de soluciones empresariales. Presenta servicios, equipo de trabajo y casos de éxito.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Corporate</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/22.webp" alt="Craft Digital" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://resplendent-lily-8dbf50.netlify.app/layout-one-4.html" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Craft Digital</h3>
-                        <p>Landing page para agencia digital creativa. Muestra servicios de diseño, desarrollo web y estrategias digitales innovadoras.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Digital</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/23.webp" alt="unClic - Admin Dashboard" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://snazzy-meringue-f766f0.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>unClic - Admin Dashboard</h3>
-                        <p>Template de dashboard administrativo completo. Interfaz moderna con múltiples componentes, gráficos y funcionalidades de gestión.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Dashboard</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/24.webp" alt="API Thailand Restaurant" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://sunny-nougat-c1cbc8.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>API Thailand Restaurant</h3>
-                        <p>Aplicación de restaurante tailandés con geolocalización. Menú digital, sistema de pedidos y localización de sucursales.</p>
-                        <div class="project-tech">
-                            <span>JavaScript</span>
-                            <span>API</span>
-                            <span>Geolocation</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/25.webp" alt="Nody Productive" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://resplendent-lily-8dbf50.netlify.app/layout-one-3.html" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Nody Productive</h3>
-                        <p>Aplicación de productividad con gestión de tareas. Interfaz limpia y funcional para organización personal y profesional.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Productivity</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/26.webp" alt="Agencia Triball" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://delicate-caramel-c91b4f.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Agencia Triball</h3>
-                        <p>Sitio web para agencia de marketing y publicidad. Presenta servicios creativos, portfolio de clientes y estrategias de branding.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Agency</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/27.webp" alt="AKdemia Dashboard" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://gregarious-zuccutto-684fff.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>AKdemia Dashboard</h3>
-                        <p>Template de dashboard para plataforma educativa. Interfaz completa para gestión de cursos, estudiantes y contenido académico.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Education</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/28.webp" alt="Booking Travel" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://chic-halva-191593.netlify.app/" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Booking Travel</h3>
-                        <p>Plataforma de reservas de viajes con Node.js y Azure. Autenticación OTP, búsqueda de rutas turísticas y sistema de reservas responsive.</p>
-                        <div class="project-tech">
-                            <span>Node.js</span>
-                            <span>Azure</span>
-                            <span>OTP</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/29.webp" alt="Booking Travel" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Microsoft Azure autenticación OTP</h3>
-                        <p>Sistema de seguridad basado en IP trabajadores y autenticación doble factor de autenticación.</p>
-                        <div class="project-tech">
-                            <span>Node.js</span>
-                            <span>Azure</span>
-                            <span>OTP</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card more-projects" style="display: none;">
-                    <div class="project-image">
-                        <img src="images/projects/30.webp" alt="Booking Travel" loading="lazy">
-                        <div class="project-overlay">
-                            <div class="project-links">
-                                <a href="https://youtu.be/VmaQ43vgZFI?si=f4rWGfCZFtFD_jyS" class="project-link" target="_blank">
-                                    <i class="fas fa-external-link-alt"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>API conexión ventas Odoo y Magento</h3>
-                        <p>Sincronización de ventas entre ERP y CMS para actualizar stock productos.</p>
-                        <div class="project-tech">
-                            <span>Magento</span>
-                            <span>Odoo</span>
-                            <span>ERP</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Botón Ver Más -->
-            <div class="projects-load-more">
-                <button id="loadMoreProjects" class="btn btn-secondary">
-                    <i class="fas fa-plus"></i> Ver Más Proyectos
-                </button>
-            </div>
+      </article>
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1556740714-a8395b3bf30f?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Restauración · Software a medida</span></div>
+        <div class="case__body">
+          <span class="case__client">Restauración</span>
+          <h3>Un punto de venta pensado para el día a día</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Agilizar la toma de pedidos y el cobro, incluyendo descuentos y propinas, sin depender de un software rígido.</dd></div>
+            <div><dt>Solución</dt><dd>Aplicación de punto de venta a medida con gestión de productos, tickets, descuentos e informes de ventas.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>Cobros más ágiles y la información de ventas disponible en todo momento.</dd></div>
+          </dl>
         </div>
-    </section>
-
-    <!-- Sección Contacto -->
-    <section id="contacto" class="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Contacto</h2>
-                <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
-            </div>
-            <div class="contact-form-only">
-                <div class="google-form-container-full">
-                    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScM48YaiZK1WLQVfYVpgoVfcCMCnVFNNRRT1wQBtk4X_LXvRw/viewform?embedded=true" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0" scrolling="no">Loading…</iframe>
-                </div>
-            </div>
+      </article>
+      <article class="case reveal">
+        <div class="case__img"><img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&h=500&fit=crop&q=75&auto=format" alt="" loading="lazy" width="800" height="500"><span class="case__tag">Empresa · Ciberseguridad</span></div>
+        <div class="case__body">
+          <span class="case__client">Seguridad corporativa</span>
+          <h3>Acceso seguro a las aplicaciones internas</h3>
+          <dl class="case__dl">
+            <div><dt>Reto</dt><dd>Proteger las herramientas internas frente a accesos no autorizados sin complicar el trabajo del equipo.</dd></div>
+            <div><dt>Solución</dt><dd>Control de acceso por red corporativa y doble factor de autenticación (OTP) integrado en la nube.</dd></div>
+            <div class="case__res"><dt>Resultado</dt><dd>Solo accede el personal autorizado, desde las ubicaciones permitidas y con una capa extra de seguridad.</dd></div>
+          </dl>
         </div>
-    </section>
+      </article>
+    </div>
+    <div class="cases__cta reveal">
+      <p>¿Tu reto se parece a alguno de estos? <strong>Probablemente ya sabemos cómo resolverlo.</strong></p>
+      <a href="#contacto" class="btn btn--accent">Cuéntanos tu caso <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; <span id="currentYear"></span> FireDevelop. Todos los derechos reservados.</p>
-                <div class="footer-links">
-                    <a href="#inicio">Inicio</a>
-                    <a href="#sobre-mi">Sobre Mí</a>
-                    <a href="#proyectos">Proyectos</a>
-                    <a href="#contacto">Contacto</a>
-                    <a href="credits.html">Créditos</a>
-                </div>
-            </div>
-        </div>
-    </footer>
+<!-- ============ STACK ============ -->
+<section class="section stack">
+  <div class="container">
+    <p class="kicker kicker--center reveal">Tecnologías con las que trabajamos</p>
+    <ul class="stack__list reveal">
+      <li>React</li><li>Next.js</li><li>Node.js</li><li>TypeScript</li><li>PHP</li><li>Python</li><li>Odoo</li><li>Magento</li><li>WooCommerce</li><li>Shopify</li><li>MySQL</li><li>PostgreSQL</li><li>MongoDB</li><li>Docker</li><li>Microsoft Azure</li><li>AWS</li><li>Microsoft 365</li><li>Linux</li><li>UniFi</li><li>OpenAI · Claude</li><li>Git</li><li>Stripe</li>
+    </ul>
+  </div>
+</section>
 
-    <script src="js/script-optimized.js"></script>
+<!-- ============ FAQ ============ -->
+<section class="section faq" id="faq">
+  <div class="container faq__grid">
+    <div>
+      <p class="kicker reveal">Preguntas frecuentes</p>
+      <h2 class="h2 reveal">Resolvemos tus <em>dudas</em>.</h2>
+      <p class="section__lead reveal">¿No encuentras lo que buscas? <a href="#contacto">Escríbenos desde el formulario</a> y te respondemos enseguida.</p>
+    </div>
+    <div class="faq__list">
+      <details class="reveal" open><summary>¿Con qué tipo de empresas trabajáis?</summary><p>Con autónomos, pymes, startups y empresas consolidadas de cualquier sector: retail, hostelería, industria, salud, educación, servicios profesionales… Lo que importa es el reto, no el tamaño.</p></details>
+      <details class="reveal"><summary>¿Cuánto cuesta un proyecto?</summary><p>Depende del alcance. Tras la primera reunión (sin coste) te enviamos una propuesta con presupuesto cerrado y desglosado por fases, para que sepas exactamente qué pagas y cuándo.</p></details>
+      <details class="reveal"><summary>¿Cuánto tiempo se tarda?</summary><p>Una web corporativa puede estar lista en 2–4 semanas; una tienda online o una implantación de ERP, entre 1 y 3 meses. Siempre trabajamos por fases para que veas resultados cuanto antes.</p></details>
+      <details class="reveal"><summary>¿Trabajáis en remoto?</summary><p>Sí. Trabajamos en remoto con clientes de España, Europa y Latinoamérica, y nos desplazamos cuando el proyecto lo requiere (por ejemplo, para instalaciones de red).</p></details>
+      <details class="reveal"><summary>¿Podéis mejorar o mantener un sistema que ya tengo?</summary><p>Por supuesto. Auditamos lo que tienes, corregimos lo urgente y proponemos un plan de mejora. No hace falta empezar de cero.</p></details>
+      <details class="reveal"><summary>¿Cómo puede ayudarme la inteligencia artificial?</summary><p>Automatizando tareas repetitivas (emails, clasificación de documentos, atención al cliente, informes) y aprovechando tus datos para decidir mejor. Empezamos por un caso de uso pequeño con retorno medible.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contacto">
+  <div class="container contact__grid">
+    <div class="contact__intro">
+      <p class="kicker reveal">Contacto</p>
+      <h2 class="h2 reveal">¿Tienes un proyecto en mente? <em>Hablemos.</em></h2>
+      <p class="section__lead reveal">Cuéntanos qué necesitas y te respondemos en menos de 24 horas laborables con los siguientes pasos. La primera consulta es gratuita y sin compromiso.</p>
+      <figure class="contact__person reveal">
+        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=720&h=560&fit=crop&q=75&auto=format" alt="Profesional sonriendo, lista para atender tu consulta" loading="lazy" width="720" height="560">
+        <figcaption><span class="dot"></span> Te respondemos en menos de 24 h laborables</figcaption>
+      </figure>
+      <ol class="next reveal">
+        <li><span>1</span><div><strong>Nos cuentas tu reto</strong><small>Rellena el formulario en un par de minutos.</small></div></li>
+        <li><span>2</span><div><strong>Te respondemos en menos de 24 h</strong><small>Con preguntas concretas o una primera propuesta.</small></div></li>
+        <li><span>3</span><div><strong>Reunión sin coste</strong><small>Analizamos juntos la mejor solución para tu negocio.</small></div></li>
+      </ol>
+    </div>
+
+    <form class="form reveal" id="contactForm" novalidate>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <fieldset class="form__chips">
+        <legend>¿En qué podemos ayudarte?</legend>
+        <label><input type="checkbox" name="servicio" value="Web / App"><span>Web / App</span></label>
+        <label><input type="checkbox" name="servicio" value="E-commerce"><span>E-commerce</span></label>
+        <label><input type="checkbox" name="servicio" value="ERP / CRM"><span>ERP / CRM</span></label>
+        <label><input type="checkbox" name="servicio" value="Inteligencia artificial"><span>IA</span></label>
+        <label><input type="checkbox" name="servicio" value="SaaS"><span>SaaS</span></label>
+        <label><input type="checkbox" name="servicio" value="Cloud / DevOps"><span>Cloud</span></label>
+        <label><input type="checkbox" name="servicio" value="Redes / Sistemas"><span>Redes</span></label>
+        <label><input type="checkbox" name="servicio" value="Ciberseguridad"><span>Seguridad</span></label>
+        <label><input type="checkbox" name="servicio" value="Otro"><span>Otro</span></label>
+      </fieldset>
+      <div class="form__row">
+        <label class="field"><span>Nombre *</span><input type="text" name="nombre" autocomplete="name" required></label>
+        <label class="field"><span>Empresa</span><input type="text" name="empresa" autocomplete="organization"></label>
+      </div>
+      <div class="form__row">
+        <label class="field"><span>Email *</span><input type="email" name="email" autocomplete="email" required></label>
+        <label class="field"><span>Presupuesto orientativo</span>
+          <select name="presupuesto">
+            <option value="">Selecciona…</option>
+            <option>Menos de 3.000 €</option>
+            <option>3.000 – 10.000 €</option>
+            <option>10.000 – 30.000 €</option>
+            <option>Más de 30.000 €</option>
+            <option>Aún no lo sé</option>
+          </select>
+        </label>
+      </div>
+      <label class="field"><span>Cuéntanos tu proyecto *</span><textarea name="mensaje" rows="4" required placeholder="Objetivos, plazos, sistemas actuales…"></textarea></label>
+      <button type="submit" class="btn btn--accent btn--lg btn--block">Enviar solicitud <svg class="ico"><use href="#i-arrow"/></svg></button>
+      <p class="form__note" id="formNote" role="status" aria-live="polite">Tus datos solo se usarán para responder a tu solicitud.</p>
+      <div class="form__done" id="formDone" hidden>
+        <span class="form__done-ico"><svg class="ico"><use href="#i-check"/></svg></span>
+        <h3>¡Mensaje enviado!</h3>
+        <p>Gracias por contactar con fireDevelop. Te responderemos en menos de 24 horas laborables.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer dark">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="brand" aria-label="fireDevelop, inicio">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__name">fire<b>Develop</b></span>
+      </a>
+      <p>Consultora tecnológica. Web, e-commerce, ERP, inteligencia artificial, cloud y redes para empresas que quieren avanzar.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Servicios</h4>
+      <a href="#servicios">Desarrollo web &amp; apps</a>
+      <a href="#servicios">Comercio electrónico</a>
+      <a href="#servicios">ERP &amp; integraciones</a>
+      <a href="#servicios">Inteligencia artificial</a>
+      <a href="#servicios">Cloud, redes &amp; seguridad</a>
+    </div>
+    <div class="footer__col">
+      <h4>Empresa</h4>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#casos">Casos</a>
+      <a href="#faq">Preguntas frecuentes</a>
+    </div>
+    <div class="footer__col">
+      <h4>Contacto</h4>
+      <a href="#contacto">Formulario de contacto</a>
+      <span class="footer__note"><svg class="ico"><use href="#i-clock"/></svg> Respuesta en menos de 24 h</span>
+      <a href="#contacto" class="btn btn--accent btn--sm">Empezar un proyecto</a>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© <span id="year">2026</span> fireDevelop. Todos los derechos reservados. · Fotografías: <a href="https://unsplash.com/es" target="_blank" rel="noopener">Unsplash</a></p>
+    <a href="#top">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<script src="/assets/js/main.js?v=4" defer></script>
 </body>
 </html>
