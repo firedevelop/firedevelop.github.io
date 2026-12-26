@@ -43,10 +43,21 @@ desde `images.unsplash.com`.
 
 ## Formulario de contacto
 
-El email no aparece en la web. El formulario envía los mensajes con [FormSubmit](https://formsubmit.co)
-(constante `FORM_ENDPOINT` en `assets/js/main.js`):
+El email no aparece en el HTML. El formulario envía los mensajes con [Web3Forms](https://web3forms.com)
+a firedevelop.com@gmail.com:
 
-1. La primera vez que alguien envíe el formulario llegará un email de FormSubmit pidiendo **activar**
-   el formulario. Hay que pulsar el enlace de confirmación.
-2. Después, FormSubmit ofrece un **alias aleatorio**. Sustituye la dirección en `FORM_ENDPOINT` por
-   `https://formsubmit.co/ajax/<alias>` para que el email no aparezca ni en el código.
+1. Pide una Access Key gratuita en web3forms.com con el email de destino.
+2. Pégala en la constante `WEB3FORMS_KEY` de `assets/js/main.js` (es pública por diseño).
+3. Mientras la constante esté vacía se usa [FormSubmit](https://formsubmit.co) como respaldo.
+
+Si el envío falla, el visitante ve un enlace `mailto:` con el mensaje ya redactado, para no perder el contacto.
+
+## Logotipo
+
+`assets/img/`:
+
+- `logo-mark.svg`: símbolo (hexágono con llama), sin texto.
+- `logo-mark-white.svg`: símbolo en blanco con la llama calada, para fondos oscuros o fotos.
+- `logo.svg` / `logo-white.svg`: logotipo completo. El texto usa la fuente Manrope (Google Fonts, licencia
+  OFL); instálala para verlo correctamente fuera de la web.
+- `favicon.svg`, `apple-touch-icon.png`, `og.png`.

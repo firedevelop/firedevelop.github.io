@@ -4,11 +4,12 @@
   const root = document.documentElement;
   root.classList.add('js');
 
-  /* Endpoint del formulario (FormSubmit). La dirección va troceada para que no
-     aparezca como texto plano. Tras activar FormSubmit puedes sustituirla por el
-     alias aleatorio que te envían, p. ej. 'https://formsubmit.co/ajax/abc123'. */
+  /* Formulario de contacto → Web3Forms (https://web3forms.com).
+     La Access Key es pública por diseño: solo permite enviar a firedevelop.com@gmail.com.
+     Mientras esté vacía se usa FormSubmit como respaldo. */
+  const WEB3FORMS_KEY = '';
   const MAIL = ['firedevelop.com', 'gmail.com'].join('@'); // never written in the HTML
-  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + MAIL;
+  const FORM_ENDPOINT = WEB3FORMS_KEY ? 'https://api.web3forms.com/submit' : 'https://formsubmit.co/ajax/' + MAIL;
 
   /* UI strings per language */
   const LANG = (root.lang || 'es').slice(0, 2);
@@ -142,11 +143,12 @@
         return;
       }
 
+      const subject = `Nuevo proyecto web${LANG === 'en' ? ' (EN)' : ''} — ${get('empresa') || get('nombre')}`;
+      const meta = WEB3FORMS_KEY
+        ? { access_key: WEB3FORMS_KEY, subject, from_name: 'Web fireDevelop', replyto: get('email'), botcheck: false }
+        : { _subject: subject, _template: 'table', _captcha: 'false', _replyto: get('email') };
       const payload = {
-        _subject: `Nuevo proyecto web${LANG === 'en' ? ' (EN)' : ''} — ${get('empresa') || get('nombre')}`,
-        _template: 'table',
-        _captcha: 'false',
-        _replyto: get('email'),
+        ...meta,
         Nombre: get('nombre'),
         Empresa: get('empresa') || '-',
         Email: get('email'),
@@ -171,7 +173,7 @@
         });
         clearTimeout(timer);
         const json = await res.json().catch(() => ({}));
-        if (!res.ok || String(json.success) === 'false') throw new Error(json.message || res.status);
+        if (!res.ok || String(json.success) !== 'true') throw new Error(json.message || res.status);
         [...form.children].forEach((el) => { if (el !== done) el.hidden = true; });
         done.hidden = false;
         form.classList.add('is-sent');
@@ -179,8 +181,8 @@
         // Fallback so no lead is lost: show a direct mailto link with the message pre-filled
         setNote(t.error, 'is-err');
         const a = document.createElement('a');
-        const body = Object.entries(payload).filter(([k]) => !k.startsWith('_')).map(([k, v]) => `${k}: ${v}`).join('\n');
-        a.href = `mailto:${MAIL}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(body)}`;
+        const body = Object.entries(payload).filter(([k]) => !(k in meta)).map(([k, v]) => `${k}: ${v}`).join('\n');
+        a.href = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
         a.textContent = MAIL;
         note.append(a, '.');
         if (window.console) console.warn('Form error:', err && err.message);
