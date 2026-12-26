@@ -45,6 +45,28 @@
   $$('a', nav).forEach((a) => a.addEventListener('click', () => setMenu(false)));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
+  /* Hero: cursor glow + lit grid + soft depth (desktop with a mouse only) */
+  const hero = $('.hero');
+  if (hero && matchMedia('(hover: hover) and (pointer: fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const bg = $('.hero__bg', hero);
+    ['hero__lit', 'hero__glow'].forEach((c) => { const el = document.createElement('div'); el.className = c; el.setAttribute('aria-hidden', 'true'); bg.after(el); });
+    const layers = [[$('.hero__copy', hero), -5.5, -4.4], [$('.hero__photo', hero), 10, 7.7], ...$$('.float', hero).map((f, i) => [f, [23, 31, 18][i], [18, 25, 14][i]])];
+    let tx = .5, ty = .4, cx = .5, cy = .4, raf = 0;
+    const step = () => {
+      cx += (tx - cx) * .08; cy += (ty - cy) * .08;
+      const dx = cx - .5, dy = cy - .4;
+      layers.forEach(([el, kx, ky]) => { if (el) el.style.translate = (dx * kx).toFixed(2) + 'px ' + (dy * ky).toFixed(2) + 'px'; });
+      raf = Math.abs(tx - cx) + Math.abs(ty - cy) > .001 ? requestAnimationFrame(step) : 0;
+    };
+    const go = () => { if (!raf) raf = requestAnimationFrame(step); };
+    hero.addEventListener('pointermove', (e) => {
+      const r = hero.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+      hero.style.setProperty('--mx', x + 'px'); hero.style.setProperty('--my', y + 'px');
+      hero.classList.add('is-hover'); tx = x / r.width; ty = y / r.height; go();
+    });
+    hero.addEventListener('pointerleave', () => { hero.classList.remove('is-hover'); tx = .5; ty = .4; go(); });
+  }
+
   /* Language switcher: close on outside click / Esc, remember choice */
   const lang = $('#lang');
   if (lang) {

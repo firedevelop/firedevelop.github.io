@@ -168,6 +168,18 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .float--c .ico { color: var(--ember-2); }
 @keyframes bob { 50% { transform: translateY(-8px); } }
 
+/* Hero cursor effect (layers added by JS on desktop) */
+.hero__glow, .hero__lit { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity .6s ease; }
+.hero.is-hover .hero__glow, .hero.is-hover .hero__lit { opacity: 1; }
+.hero__glow { background: radial-gradient(480px circle at var(--mx, 70%) var(--my, 40%), rgba(255, 106, 31, .26), rgba(255, 181, 71, .12) 40%, transparent 70%); }
+.hero__lit {
+  background:
+    linear-gradient(rgba(255, 91, 31, .5) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(255, 91, 31, .5) 1px, transparent 1px) 0 0 / 56px 56px;
+  -webkit-mask-image: radial-gradient(240px circle at var(--mx, -999px) var(--my, -999px), #000, transparent 75%);
+  mask-image: radial-gradient(240px circle at var(--mx, -999px) var(--my, -999px), #000, transparent 75%);
+}
+
 /* Orbit (approach section) */
 .approach__visual { position: relative; aspect-ratio: 1; width: 100%; max-width: 500px; }
 .orbit { position: absolute; inset: 0; width: 100%; height: 100%; }
